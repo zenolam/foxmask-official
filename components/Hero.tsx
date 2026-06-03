@@ -21,7 +21,7 @@ export function Hero({ t }: { t: (key: string) => string }) {
         <FadeIn delay={200}>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="https://github.com/foxmask/foxmask/releases/latest"
+              href="https://github.com/zenolam/foxmask-app-releases"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto px-8 py-3.5 rounded-lg bg-gray-900 text-white font-medium hover:bg-gray-800 dark:bg-white dark:text-gray-900 dark:hover:bg-gray-100 transition-colors text-base text-center inline-flex items-center justify-center gap-2"
