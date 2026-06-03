@@ -1,0 +1,10 @@
+{"ts":"2026-06-02T17:03:34.718Z","cmd":"goto","args":"http://localhost:3000","origin":"http://localhost:3000/","durationMs":44,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-02T17:03:41.564Z","cmd":"screenshot","args":"/tmp/foxmask-homepage.png","origin":"http://localhost:3000/","durationMs":1134,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-02T17:03:53.178Z","cmd":"snapshot","args":"-c","origin":"http://localhost:3000/","durationMs":12,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-02T17:04:07.342Z","cmd":"data","args":"--meta","origin":"http://localhost:3000/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-02T17:04:07.702Z","cmd":"data","args":"--jsonld","origin":"http://localhost:3000/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-02T17:04:08.974Z","cmd":"responsive","args":"/tmp/foxmask-responsive","origin":"http://localhost:3000/","durationMs":287,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-02T17:04:25.864Z","cmd":"console","args":"--errors","origin":"http://localhost:3000/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-02T17:04:34.543Z","cmd":"screenshot","args":"/tmp/foxmask-fullpage.png","origin":"http://localhost:3000/","durationMs":141,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-02T17:05:15.724Z","cmd":"scroll","args":"#showcase","origin":"http://localhost:3000/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-02T17:05:16.851Z","cmd":"screenshot","args":"/tmp/foxmask-showcase.png --selector #showcase","origin":"http://localhost:3000/","durationMs":77,"status":"ok","hasCookies":false,"mode":"launched"}
